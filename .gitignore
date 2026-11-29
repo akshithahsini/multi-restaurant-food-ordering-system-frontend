@@ -1,4 +1,10 @@
-node_modules/
-dist/
+target/
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
+*.log
 .env
-.env.local
+application-local.properties
+src/main/resources/application.properties
